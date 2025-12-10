@@ -1,0 +1,11 @@
+package inherit2;
+
+public class Student {
+	protected String roll;
+	public Student() {
+		protected void sitForExam(Exam ex, Department dept) {
+			System.out.print(ex.examType);
+			
+		}
+	}
+}

@@ -1,0 +1,14 @@
+package data_type;
+
+public class Promote {
+
+	public static void main(String[] args) {
+		byte b= 42;
+		char c='a';
+		short s = 1024;
+		int i = 
+		// TODO Auto-generated method stub
+
+	}
+
+}

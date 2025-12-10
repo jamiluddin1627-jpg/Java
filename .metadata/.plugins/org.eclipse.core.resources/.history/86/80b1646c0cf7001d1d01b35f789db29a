@@ -1,0 +1,33 @@
+package Exception_handling;
+
+public class ExceptionDemo {
+	int x;
+	int y;
+
+	ExceptionDemo(int x, int y) {
+		this.x = x;
+		this.y = y;
+	}
+
+	int divide() {
+		int div = x / y;
+		return (div);
+
+	}
+
+	int addition() {
+
+		int add = x + y;
+		return (add);
+
+	}
+
+	public static void main(String[] args) {
+		ExceptionDemo ob = new ExceptionDemo(10, 0);
+		ob.divide();
+		System.out.println(ob.divide());
+		ob.addition();
+		System.out.println(ob.addition());
+	}
+
+}
